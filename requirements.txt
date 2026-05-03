@@ -1,0 +1,4 @@
+# CTF Toolkit — Python dependencies
+# All scripts use stdlib only — no pip install needed.
+# External tools required on system:
+#   sudo apt install nmap gobuster ffuf wordlists seclists
